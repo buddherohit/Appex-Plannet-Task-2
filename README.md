@@ -74,7 +74,16 @@ Ensure you have [Node.js](https://nodejs.org/) installed on your machine.
     ```bash
     npm run build
     ```
-
+react
+bootstrap
+javascript
+authentication
+login-page
+registration-form
+responsive-design
+frontend
+vite
+web-development
 ---
 
 ## ☁️ Deployment Guide
